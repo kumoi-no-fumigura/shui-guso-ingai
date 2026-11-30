@@ -36,7 +36,7 @@ zkt-shuigusou-ingai-0335	335			きて訪はぬ人のあたりをさは見ばや�
 zkt-shuigusou-ingai-0336	336			己のみ秋をばよそに御室山岩むす苔に時雨ふれども	
 zkt-shuigusou-ingai-0337	337			具の浦入江の波に秋暮れてあはれ寂しき風の音哉	
 zkt-shuigusou-ingai-0338	338			散る木の葉重なる霜に跡もなし山路の奥の秋の通路	
-zkt-shuigusou-ingai-0339	339			今更に添ふべき秋の日數かは〓とわりもなき物恨み哉	
+zkt-shuigusou-ingai-0339	339			今更に添ふべき秋の日數かはことわりもなき物恨み哉	
 zkt-shuigusou-ingai-0340	340			照りかはる紅葉を案の光にてまづ月ほそき有明の山	
 zkt-shuigusou-ingai-0341	341			妻こふる鹿の心もいかならむ己が聲さへかざる秋風	
 zkt-shuigusou-ingai-0342	342			瑞瑞の水にしきの林いろ〳〵に心うきたつ秋の山川	

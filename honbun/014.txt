@@ -30,7 +30,7 @@ zkt-shuigusou-ingai-0680	679	忍懸		哀とも人に知らるゝ思だに積る�
 zkt-shuigusou-ingai-0681	680	不逢戀		さよ衣恨を人に重ねつヽあはでやよゝを隔果つべき	
 zkt-shuigusou-ingai-0682	681	初逢戀		むすびてもなか〳〵濡るゝ袂哉阿武隈川の深き思に	
 zkt-shuigusou-ingai-0683	682	後期戀		染りするは山が峯の露けきも歸に道は迷はぬものを	
-zkt-shuigusou-ingai-0684	683	逢不遇戀		逢見てもあはでも同じ歎にて誓ひし〓とは變果てぬる	
+zkt-shuigusou-ingai-0684	683	逢不遇戀		逢見てもあはでも同じ歎にて誓ひしことは變果てぬる	
 zkt-shuigusou-ingai-0685	684	旅戀		秋萩の下葉を結ぶ草まくら色づく袖の露をまがへよ	
 zkt-shuigusou-ingai-0686	685	思		淺ましや浚間の嶽に立つ煙たへぬ思を知る人もなしt	
 zkt-shuigusou-ingai-0687	686	片戀		味氣なく歎く命も絕えぬべし忘られはつる長き契に七	

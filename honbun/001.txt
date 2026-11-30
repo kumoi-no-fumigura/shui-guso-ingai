@@ -5,7 +5,7 @@ zkt-shuigusou-ingai-0004	4			。過ぎがてにつめどたまらぬ唐齊うら
 zkt-shuigusou-ingai-0005	5			深山路や霞は雪の上とぢてなほ雲うづむ草の庵かな	
 zkt-shuigusou-ingai-0006	6			。蟲の音は寢覺の夢に覺えつゝ秋の春にも成にける哉	
 zkt-shuigusou-ingai-0007	7			めづらしき大宮人の梓弓はるのまとゐの跡を尋ねて	
-zkt-shuigusou-ingai-0008	8			〓端にぞまだ俤は見えながらさめゆく夢も梅の匂に	
+zkt-shuigusou-ingai-0008	8			軒端にぞまだ俤は見えながらさめゆく夢も梅の匂に	
 zkt-shuigusou-ingai-0009	9			春の夜の半のつきの月影の臘げならず身にもしむ哉	
 zkt-shuigusou-ingai-0010	10			長らへむ命をいつと思ふにも後を待べき花の影かは	
 zkt-shuigusou-ingai-0011	11			誰すみて心の限つくすらむ花に霞めるをちの山ぎは	
@@ -22,7 +22,7 @@ zkt-shuigusou-ingai-0021	21	夏		程もなく去年の月日の廻合ひて又�
 zkt-shuigusou-ingai-0022	22			友待ちし垣根の雪の色ながら夏をば人につぐる卯花	
 zkt-shuigusou-ingai-0023	23			取敢ず過る日數の程もなく返しし小田に早苗植う也	
 zkt-shuigusou-ingai-0024	24			來鳴くなるしげみが底の時鳥心の松の色や分くらむ	
-zkt-shuigusou-ingai-0025	25			住みみにや岩もる〓水手に汲て夏よそげなる松の木の下	
+zkt-shuigusou-ingai-0025	25			住みみにや岩もる淸水手に汲て夏よそげなる松の木の下	
 zkt-shuigusou-ingai-0026	26			苦びさし煙は絶えて程過ぎぬ雲と波との五月雨の空	
 zkt-shuigusou-ingai-0027	27			此は賤が伏屋のかきならひ凉しく咲ける夕顏の花	
 zkt-shuigusou-ingai-0028	28			梢の葉のそよぐ一木の下蔭に契らでつどふ村の里人	

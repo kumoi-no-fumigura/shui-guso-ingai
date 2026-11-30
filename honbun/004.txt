@@ -35,12 +35,12 @@ zkt-shuigusou-ingai-0184	184			以嵐だにかごとがましき深山邊に筱�
 zkt-shuigusou-ingai-0185	185			降初めて下葉おもりし松が枝を梢も堪へや積る白雪	
 zkt-shuigusou-ingai-0186	186			萎れ葦のほずゑの色に秋過て雪ぞとヾまる遠近の岸	
 zkt-shuigusou-ingai-0187	187			一友哀ふ千鳥なくなり領布ふりし松浦の山の跡の湖風	
-zkt-shuigusou-ingai-0188	188			傳ひこし筧の〓水氷柱ゐて袖にぞ出づる冬の夜の月	
+zkt-shuigusou-ingai-0188	188			傳ひこし筧の淸水氷柱ゐて袖にぞ出づる冬の夜の月	
 zkt-shuigusou-ingai-0189	189			五下の思上毛の氷くたくらし浮寢の明のよはに鳴く聲	
 zkt-shuigusou-ingai-0190	190			いかゞする枕も床も氷にて月もり明す瀨々の解代木	
 zkt-shuigusou-ingai-0191	191			蘆たづの聲ぞ雲居にきこゆなる玉の臺は霜深くして	
 zkt-shuigusou-ingai-0192	192			か深き夜に少女の姿かぜとぢて雲路にみてる萬代の聲	
-zkt-shuigusou-ingai-0193	193			散る雪にみ〓とはすみて少女子の袖の色增す百敷の庭	
+zkt-shuigusou-ingai-0193	193			散る雪にみことはすみて少女子の袖の色增す百敷の庭	
 zkt-shuigusou-ingai-0194	194			〓子子のつ行手に人の栞る哉狩場の小野の柴の立枝を	
 zkt-shuigusou-ingai-0195	195			幾千代と限もしらぬ雲の上に遙かにすめる朝倉の聲	
 zkt-shuigusou-ingai-0196	196			炭竈の煙の下に積むものは寒きをねがふ歎き也けり	

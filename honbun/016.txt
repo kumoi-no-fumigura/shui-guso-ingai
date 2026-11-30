@@ -39,9 +39,9 @@ zkt-shuigusou-ingai-0789	788	雜二十首曉更寢覺		明けやらぬ鳥のね�
 zkt-shuigusou-ingai-0790	789			植ねおきし我が物からの庭の松夕は風の聲ぞ侮しき	
 zkt-shuigusou-ingai-0791	790	雨中綠竹		一色色へへ靑葉の竹の憂き節に身を知る雨の哀れ世中	
 zkt-shuigusou-ingai-0792	791	浪洗石苔		早瀬川いはうつ波の白妙に苦の袂もいろぞつれなき	
-zkt-shuigusou-ingai-0793	792	高山待月		比良の山みねの木枯拂ふよは心〓くも月を待つかな	
+zkt-shuigusou-ingai-0793	792	高山待月		比良の山みねの木枯拂ふよは心淸くも月を待つかな	
 zkt-shuigusou-ingai-0794	793	山中瀧水		雲深きあたりの山に包まれて音のみ落つる瀧の白玉	
-zkt-shuigusou-ingai-0795	794	河水流〓		秋の水〓瀧川の夕日かげ木葉もうかず發るばかりは	
+zkt-shuigusou-ingai-0795	794	河水流〓		秋の水淸瀧川の夕日かげ木葉もうかず發るばかりは	
 zkt-shuigusou-ingai-0796	795	春秋野遊		問じ野の霞も霧も分けなれぬ初音の小松まつ蟲の聲	
 zkt-shuigusou-ingai-0797	796	關路行客		行く人の形見も仇に置く露を吹きな拂ひそ關の秋風	
 zkt-shuigusou-ingai-0798	797	山家夕嵐		暮れかゝる四方の草木の山風に己れ萎るゝ柴の袖垣	
