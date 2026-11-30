@@ -45,6 +45,6 @@ zkt-shuigusou-ingai-0645	644	七夕		七夕のあひ見る年は重なれど馴�
 zkt-shuigusou-ingai-0646	645	萩		一路わくる野原の萩の花摺は月さへ袖にうつる也けり	
 zkt-shuigusou-ingai-0647	646	女郞花		女郎花をるもをしまぬ白露の玉の答いかさまにせむ	
 zkt-shuigusou-ingai-0648	647	薄		あだし野の風に亂るゝ糸薄くる人なしに何招くらむ	
-zkt-shuigusou-ingai-0649	648	刈萱		が風すぐる萱が下根の露ばかり程なき世をや思亂れむ	
+zkt-shuigusou-ingai-0649	648	刈萱		風すぐる萱が下根の露ばかり程なき世をや思亂れむ	
 zkt-shuigusou-ingai-0650	649	聞		七一秋の來て綻びぬとや藤裕裾野の原の四方ににほへる	
 zkt-shuigusou-ingai-0651	650			人原原や霧の絶間に風吹ば色も身にしむ物にぞ有ける	
