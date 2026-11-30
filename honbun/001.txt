@@ -1,7 +1,7 @@
 zkt-shuigusou-ingai-0001	1	春		五の年を一年かさぬとや霞も雲にたちは添ふらむ	
 zkt-shuigusou-ingai-0002	2			互る夜はまだ冬ながら月影の曇もはてぬ景色なさ哉	
 zkt-shuigusou-ingai-0003	3			日日照す光に雪きえて若菜ぞ春をまづは知りける	
-zkt-shuigusou-ingai-0004	4			〓。過ぎがてにつめどたまらぬ唐齊うら若くなく爲の聲	
+zkt-shuigusou-ingai-0004	4			。過ぎがてにつめどたまらぬ唐齊うら若くなく爲の聲	
 zkt-shuigusou-ingai-0005	5			深山路や霞は雪の上とぢてなほ雲うづむ草の庵かな	
 zkt-shuigusou-ingai-0006	6			。蟲の音は寢覺の夢に覺えつゝ秋の春にも成にける哉	
 zkt-shuigusou-ingai-0007	7			めづらしき大宮人の梓弓はるのまとゐの跡を尋ねて	
@@ -9,7 +9,7 @@ zkt-shuigusou-ingai-0008	8			〓端にぞまだ俤は見えながらさめゆく
 zkt-shuigusou-ingai-0009	9			春の夜の半のつきの月影の臘げならず身にもしむ哉	
 zkt-shuigusou-ingai-0010	10			長らへむ命をいつと思ふにも後を待べき花の影かは	
 zkt-shuigusou-ingai-0011	11			誰すみて心の限つくすらむ花に霞めるをちの山ぎは	
-zkt-shuigusou-ingai-0012	12			〓窓越に花ふく風の過ぎぬればあつめぬ雪ぞ袖に匂へる	
+zkt-shuigusou-ingai-0012	12			窓越に花ふく風の過ぎぬればあつめぬ雪ぞ袖に匂へる	
 zkt-shuigusou-ingai-0013	13			問ならば折りて歸らむ時の間に暮ぬる山の花の一枝	
 zkt-shuigusou-ingai-0014	14			波の上も春は霞の中なれば櫻貝をぞまづはよせける	
 zkt-shuigusou-ingai-0015	15			紀の國や吹上の濱の濱風も春はのどけく成ぬべら也	

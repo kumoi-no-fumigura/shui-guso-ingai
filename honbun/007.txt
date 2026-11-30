@@ -6,7 +6,7 @@ zkt-shuigusou-ingai-0305	305			烈しさもこの頃よりよ立田山まつの�
 zkt-shuigusou-ingai-0306	306			きしのまゝ茂みさ枝の露分て袖を形見のそが菊の花	
 zkt-shuigusou-ingai-0307	307			野のほか四方の草葉も衰へて都の夢をむすぶ初霜	
 zkt-shuigusou-ingai-0308	308			知りたやな暮行く果を眺ても我が世に馴れむ秋の契を	
-zkt-shuigusou-ingai-0309	309			いたきすさむ藻汐の煙ほの／″＼と麻き廉かず秋の夕幕	
+zkt-shuigusou-ingai-0309	309			いたきすさむ藻汐の煙ほの〳〵と麻き廉かず秋の夕幕	
 zkt-shuigusou-ingai-0310	310			釣のうかぶ波路に月おいて人と秋との別をぞ思ふ	
 zkt-shuigusou-ingai-0311	311			行ききる果は我が身の年月を淚も秋も今日は止らず	
 zkt-shuigusou-ingai-0312	312	建久三年九月十三夜左大將殿に參りたりしかば俄に人々召し遺して今こむといひしばかりにといふ歌をかみに置きて詠ませられしにこれらは書きとゞむべき物にもあらねど筆をだに染めあへぬ亂りがはしさも中々やうかはりてやとて		いかならむ外山の原に秋くれて嵐にはるゝ峰の月影	
@@ -17,15 +17,15 @@ zkt-shuigusou-ingai-0316	316			年の內はよし唯秋のなからなむ心も�
 zkt-shuigusou-ingai-0317	317			幾返り紅葉きぬらむ柞原ちりしく木の葉秋を重ねて	
 zkt-shuigusou-ingai-0318	318			引替る冬の景色の寂しさをまだきに見する秋の山里	
 zkt-shuigusou-ingai-0319	319			知る知ず宿わかるべき今宵かは秋風すさむ庭の月影	
-zkt-shuigusou-ingai-0320	320			〓〓状の葉の花なきすゑの露の色月の情は猶おかれけり	
+zkt-shuigusou-ingai-0320	320			状の葉の花なきすゑの露の色月の情は猶おかれけり	
 zkt-shuigusou-ingai-0321	321			雁がねの遙に名のる一聲も物思ふ袖の露ぞうけゝる	
 zkt-shuigusou-ingai-0322	322			よな龍能んの花の色社咲そむれなべての秋は淺芽生の里	
 zkt-shuigusou-ingai-0323	323			西の空いかなる關戶さし込て月と秋との影を留めむ	
 zkt-shuigusou-ingai-0324	324			何を思ふとも知らぬ淚かな秋の寢ざめの曉のとこ	
 zkt-shuigusou-ingai-0325	325			かねてより思ひー色に過ざにけり嵐の山の秋の暮方	
-zkt-shuigusou-ingai-0326	326			的〓的のににつづる波風に入江かなしき秋のくれかな	
+zkt-shuigusou-ingai-0326	326			的舟的のににつづる波風に入江かなしき秋のくれかな	
 zkt-shuigusou-ingai-0327	327			木の葉落ぬ草葉は枯ぬ何をかは山にも野にも人の詠めむ	
-zkt-shuigusou-ingai-0328	328			〓りりくくええぬる雲の終夜まだた靡かぬ秋の夜の月	
+zkt-shuigusou-ingai-0328	328			殘りりくくええぬる雲の終夜まだた靡かぬ秋の夜の月	
 zkt-shuigusou-ingai-0329	329			あらぬ夜と思ふ計に宿はいでの心の果は月の行方に	
 zkt-shuigusou-ingai-0330	330			輸廻して個々享くる人の世になほ秋の夜の月ぞ少き	
 zkt-shuigusou-ingai-0331	331			あまた見し秋にも更に思ほえずか計すめる月の面影	
@@ -39,7 +39,7 @@ zkt-shuigusou-ingai-0338	338			散る木の葉重なる霜に跡もなし山路�
 zkt-shuigusou-ingai-0339	339			今更に添ふべき秋の日數かは〓とわりもなき物恨み哉	
 zkt-shuigusou-ingai-0340	340			照りかはる紅葉を案の光にてまづ月ほそき有明の山	
 zkt-shuigusou-ingai-0341	341			妻こふる鹿の心もいかならむ己が聲さへかざる秋風	
-zkt-shuigusou-ingai-0342	342			瑞瑞の水にしきの林いろ／＼に心うきたつ秋の山川	
+zkt-shuigusou-ingai-0342	342			瑞瑞の水にしきの林いろ〳〵に心うきたつ秋の山川	
 zkt-shuigusou-ingai-0343	343			唐國の昔の人もたへざりし秋のあはれは誰か忍ばぬ	
 zkt-shuigusou-ingai-0344	344			なべてにぞ皆言葉は成ぬべきまだ見ぬ月の秋の光を	
 zkt-shuigusou-ingai-0345	345	いろは文字くさり同じ頃の事にやいづれももとの御歌にかへむとすれば色々もいとヾありがたくや十五首和歌木		國富める民の竈の煙にも外山の木々の本ぞ知らるゝ	
