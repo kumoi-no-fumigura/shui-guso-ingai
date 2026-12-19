@@ -27,24 +27,24 @@ zkt-shuigusou-ingai-0226	226			後にまた誰か來て見む谷川やむすぶ�
 zkt-shuigusou-ingai-0227	227			一をりごとに哀もよほす籠かな秋のすゑ葉の菊の白露	
 zkt-shuigusou-ingai-0228	228			二ににるるむむかひなく行秋にまだ見ぬ程の長月の月	
 zkt-shuigusou-ingai-0229	229			やきにやく秋の入江の相哉夕くれなゐを分くる山風	
-zkt-shuigusou-ingai-0230	230			權少	
-zkt-shuigusou-ingai-0231	231			な染めぬより時雨まつらし大堰河嵐の山の夏の木の本	
-zkt-shuigusou-ingai-0232	232			釣射にはかなくあかす旅人のうきね凉しき夏の短夜	
-zkt-shuigusou-ingai-0233	233			一ねに返る花を恨みし春よりも形見とまらぬ夏の幕哉	
-zkt-shuigusou-ingai-0234	234	秋十首		ニ波路より秋や立つらむ須膚の關朝けの空に變る浦風	
-zkt-shuigusou-ingai-0235	235			維のへうし紐の玉ゆらとき風は天の河原に雲や捲らむ	
-zkt-shuigusou-ingai-0236	236			紐ぶぶ靈荻ふく風のいろごとに心みだるゝ眞野の萩原	
-zkt-shuigusou-ingai-0237	237			法学ののささかかる月影の袖に露おく秋は來にけり	
-zkt-shuigusou-ingai-0238	238			井筒より馴れこし髪の長き夜を獨かきやる秋の手枕	
-zkt-shuigusou-ingai-0239	239			殘なな散散なな後のいかならむ下葉色づく萩の白露	
-zkt-shuigusou-ingai-0240	240			惜侘び心もつきの夜を重ね月傾ぶけば秋もとまらず	
-zkt-shuigusou-ingai-0241	241			〓返返し幾秋風にたぐふらむ正木のかづら色變りつゝ	
-zkt-shuigusou-ingai-0242	242			聞ぞうき秋を限と眺めても月に別るゝ形見なりせば	
-zkt-shuigusou-ingai-0243	243			松風はたぐふ木葉もなき物を秋の殘らぬ聲聞ゆらむ	
-zkt-shuigusou-ingai-0244	244	冬十首		みけたずとも優く置ける露をだに秋の形見は拂ふ木枯	
-zkt-shuigusou-ingai-0245	245			シ深き夜の楢の葉分に傅ひ來て時雨にかへる夢の通路	
-zkt-shuigusou-ingai-0246	246			この內の思も冬やまさるらむ箱に迷へるつるの諸聲	
-zkt-shuigusou-ingai-0247	247			えこそ見ね打以す程の夢をだに風にわぶる椎の下蔭	
-zkt-shuigusou-ingai-0248	248			蝶のゐし花はさながら霜かれて匂ぞ殘る菊の眞垣に	
-zkt-shuigusou-ingai-0249	249			い叢鴨の騷ぐ入江に氷柱ゐて重なる霜の幾重さゆらむ	
-zkt-shuigusou-ingai-0250	250			ささかかる字治の河長袖ぬれて平のほかに拂ふ白雪	
+zkt-shuigusou-ingai-0229a01	230			又は見し秋をかぎりの立田山紅葉の上に時雨ふる頃	
+zkt-shuigusou-ingai-0229a02	231			煙さへ目にたつ今朝の住ひ哉梢あらはに晴るゝ山里	
+zkt-shuigusou-ingai-0229a03	232	冬十首		冬來ぬとつげの枕の下さえてまづ霜こほる轉寢の袖	
+zkt-shuigusou-ingai-0229a04	233			越の山又此頃のいかならむなべての峰にそゝぐ初雪	
+zkt-shuigusou-ingai-0229a05	234			江の南若菜のくさも緣にて春のかげなる神無月かな	
+zkt-shuigusou-ingai-0229a06	235			寺々に同じく響く鐘の音に今年も冬のまづ聞ゆらむ	
+zkt-shuigusou-ingai-0229a07	236			跡絕て落ちし木の葉に雪降ぬ誰計はと待つ人もなし	
+zkt-shuigusou-ingai-0229a08	237			佐保河の瀨々の岩浪ふみしだき氷に侘ぶる小夜衞哉	
+zkt-shuigusou-ingai-0229a09	238			雉子なく狩場の雪に假寢せむそだのふし柴暫宿かせ	
+zkt-shuigusou-ingai-0229a10	239			雪おもる松の響きを友として山路も冬も深き宿かな	
+zkt-shuigusou-ingai-0229a11	240			廻合ふ程なき今日は許多へぬ偖幾年を迎ふべき身ぞ	
+zkt-shuigusou-ingai-0229a12	241	戀七首		水莖のはかなき跡を知べにて今日せきかぬる袖の柵	
+zkt-shuigusou-ingai-0229a13	242			敷妙の枕の下にみなぎりてやがてもくだす淚河かな	
+zkt-shuigusou-ingai-0229a14	243			繪にかける鳥とも更に見馴じな羽を雙ぶる契無れば	
+zkt-shuigusou-ingai-0229a15	244			久しくもなりにける哉假初と契りし儘の世の優さは	
+zkt-shuigusou-ingai-0229a16	245			諸共に絞る淚の色なれて誰かおくるゝ袖はくたさむ	
+zkt-shuigusou-ingai-0229a17	246			せめて思ふ今一度のあふ事は渡らむ河や契なるべき	
+zkt-shuigusou-ingai-0229a18	247			捨てやらず猶立歸る心まで思へばつらき世々の契を	
+zkt-shuigusou-ingai-0229a19	248	この歌を越中の侍從見てやがて書きつけて遣したりし返事に又　春十首		幾返り山も霞みて年ふらむ春立つ今朝の三吉野の原	
+zkt-shuigusou-ingai-0229a20	249			ろくやをん照す朝日に雪消えて春の光もまづや導く	
+zkt-shuigusou-ingai-0229a21	250			初音なけ今は鶯の谷の戶を閉たる雪のふるす也とも	

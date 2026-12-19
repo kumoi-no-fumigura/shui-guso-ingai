@@ -29,7 +29,9 @@
  "license": {
   "text": "CC0 1.0"
  },
- "translation": "",
+ "translation": {
+  "count": 77
+ },
  "blocks": [
   {
    "id": "zkt-shuigusou-ingai-0001",
@@ -3238,6 +3240,496 @@
    "jo": ""
   },
   {
+   "id": "zkt-shuigusou-ingai-0229a01",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "又は見し秋をかぎりの立田山紅葉の上に時雨ふる頃",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a02",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "煙さへ目にたつ今朝の住ひ哉梢あらはに晴るゝ山里",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a03",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "冬十首",
+   "author": "",
+   "text": "冬來ぬとつげの枕の下さえてまづ霜こほる轉寢の袖",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a04",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "越の山又此頃のいかならむなべての峰にそゝぐ初雪",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a05",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "江の南若菜のくさも緣にて春のかげなる神無月かな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a06",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "寺々に同じく響く鐘の音に今年も冬のまづ聞ゆらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a07",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "跡絕て落ちし木の葉に雪降ぬ誰計はと待つ人もなし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a08",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "佐保河の瀨々の岩浪ふみしだき氷に侘ぶる小夜衞哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a09",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "雉子なく狩場の雪に假寢せむそだのふし柴暫宿かせ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a10",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "雪おもる松の響きを友として山路も冬も深き宿かな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a11",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "廻合ふ程なき今日は許多へぬ偖幾年を迎ふべき身ぞ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a12",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "戀七首",
+   "author": "",
+   "text": "水莖のはかなき跡を知べにて今日せきかぬる袖の柵",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a13",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "敷妙の枕の下にみなぎりてやがてもくだす淚河かな",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a14",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "繪にかける鳥とも更に見馴じな羽を雙ぶる契無れば",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a15",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "久しくもなりにける哉假初と契りし儘の世の優さは",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a16",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "諸共に絞る淚の色なれて誰かおくるゝ袖はくたさむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a17",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "せめて思ふ今一度のあふ事は渡らむ河や契なるべき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a18",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "捨てやらず猶立歸る心まで思へばつらき世々の契を",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a19",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "この歌を越中の侍從見てやがて書きつけて遣したりし返事に又　春十首",
+   "author": "",
+   "text": "幾返り山も霞みて年ふらむ春立つ今朝の三吉野の原",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a20",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "ろくやをん照す朝日に雪消えて春の光もまづや導く",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a21",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "初音なけ今は鶯の谷の戶を閉たる雪のふるす也とも",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a22",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "江に生る眞菰をあさるとて影にも駒の離れぬる哉",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a23",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "星の影の西に廻るも惜まれて明なむとする春夜の空",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a24",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "へりも糸も絕えたるみすの跡も皆花に埋める古鄕の春",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a25",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "鳥の音も花の香りも春ながら眺めはれせぬ蓬生の宿",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a26",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "契らねど人の待たるゝ夕哉狩花殘る今日のたつみに",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a27",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "りちの歌に琴の音あへる夕まぐれ片糸靡く庭の靑柳",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a28",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "沼水のあたりも匂ふ杜若今日のみ春と見てや返らむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a29",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "夏十首",
+   "author": "",
+   "text": "流轉するみつの境の似れる哉惜みし春も別れぬる夏",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a30",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "緖を絕えて亂るゝ玉と見ゆる哉雨の名殘の卯花の露",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a31",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "我のみや聞きて語らむ郭公まだ里なれぬ暮の一こゑ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a32",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "假初のつまとは見れど菖蒲草軒の匂に幾夜なるらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a33",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "よきて吹け花たちばなの下風に匂も色もさそふ淚を",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a34",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "尋ねつる岩井の淸水岩越えて結ばぬ袖に秋風ぞ吹く",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0229a35",
+   "pid": "873675",
+   "pages": [
+    79
+   ],
+   "no": null,
+   "kotobagaki": "",
+   "author": "",
+   "text": "れいの聲かねのひゞきも秋近し庵も寺も山深くして",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
    "id": "zkt-shuigusou-ingai-0230",
    "pid": "873675",
    "pages": [
@@ -6192,15 +6684,253 @@
    "jo": ""
   },
   {
+   "id": "zkt-shuigusou-ingai-0440a",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "更無俗物當人眼、但有泉聲洗我心",
+   "author": "",
+   "text": "世の憂さも離れて落る瀧の音に心の底も今ぞ澄ぬる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0440b",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "盡日坐復臥、不離一室中、中心本無繫、亦與出門同",
+   "author": "",
+   "text": "あくがるゝ心一つぞさしこめぬ槇の板戶の明暮る空",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0440c",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "進不厭朝市、退不戀人寰",
+   "author": "",
+   "text": "里近き栖を分きて尋ねねど仕ふる道を厭ふともなし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0440d",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "深閉竹間扉、靜掃松下地、獨嘯晩風前、何人知此意",
+   "author": "",
+   "text": "夕まぐれ竹のは山にかくろへて獨やすらふ庭の松風",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0440e",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "頽然環堵客、蘿蕙爲巾帶",
+   "author": "",
+   "text": "あらはれて浮世隔つる色やこれ山路に深き苔の狹衣",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
    "id": "zkt-shuigusou-ingai-0441",
    "pid": "873675",
    "pages": [
     81
    ],
    "no": null,
-   "kotobagaki": "",
+   "kotobagaki": "心足卽爲富、身閑乃當貴、富貴在此中、何必居高位",
    "author": "",
-   "text": "の心足卽爲富、身関仍當貴、富貴在此中、、何必",
+   "text": "歎かれず思ふ心にそむかねば宮も藁屋もおのが樣々",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441a",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "看雪尋花翫風月、洛陽城裏七年閑",
+   "author": "",
+   "text": "人とはぬ月と花とに明けくれて都ともなし年々の空",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441b",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "述懷十首　置心世事外、無喜亦無憂",
+   "author": "",
+   "text": "心から包むも袖のよそなればくたす計の物も思はず",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441c",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "欲留年少待富貴、富貴不來年少去",
+   "author": "",
+   "text": "さり共と待來し程は杉の戶に積れば人の月ぞ古ゆく",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441d",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "春去有來日、我老無少時",
+   "author": "",
+   "text": "鶯の古巣は更に霞めどもうき老らくの返る日ぞなき",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441e",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "我有一言君記取、世間自取苦人多",
+   "author": "",
+   "text": "暇なき海士の釣繩うちはへてうきも沈みも哀れ世中",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441f",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "從道人生都是夢、夢中歡笑亦勝愁",
+   "author": "",
+   "text": "大方の憂世に永き夢の中も戀しき人を見ては賴まじ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441g",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "生死尙復然、其餘安足道",
+   "author": "",
+   "text": "魂きはる命をだにも知ぬ世に云にも足ぬ身をば歎かず",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441h",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "身心一無繫、浩々如虛舟",
+   "author": "",
+   "text": "浦風や身をも心に任せつゝ行く方やすき海士の釣舟",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441i",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "委形老少外、忘懷死生間",
+   "author": "",
+   "text": "起きしも人の尤めぬ床の上は長きも知ず秋の夜の霜",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441j",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "我若未忘世、雖閑心亦忙、世若未忘我、雖退身難藏、我今異於是、身世交相忘",
+   "author": "",
+   "text": "世中も厭ふ心も軒に生ふる草の葉深く霜やおくらむ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441k",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "人生無幾何、如寄天地間、心有千載憂、身無一日閑",
+   "author": "",
+   "text": "下咽ぶ色や綠の松風の一日やすめぬ身をしぼりつゝ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0441l",
+   "pid": "873675",
+   "pages": [
+    81
+   ],
+   "no": null,
+   "kotobagaki": "無常十首　親愛自零落、存者仍別離",
+   "author": "",
+   "text": "武藏野の草葉の露も置きとめず過る月日ぞ永き別路",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -8259,6 +8989,286 @@
    "kotobagaki": "雙蓬霜色先秋變、地芥恩餘老匹抛",
    "author": "",
    "text": "御禊する庶の立葉は宿ごとに刈る程もなく抛てつ也",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588a",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "金韻忽生殘暑盡、獨吟古集早秋詩",
+   "author": "",
+   "text": "秋に堪ぬ言のはのみぞ色に出る大和の歌も唐の詩も",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588b",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "亂風荻葉傷人夕、飜浪荷花結子時",
+   "author": "",
+   "text": "めに立ぬ垣根に交る梶の葉も道行き人の手に馴す時",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588c",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "柴戶掩扉蟲雨冷、草廬待曙曉天遲",
+   "author": "",
+   "text": "秋風に荻の上葉は戰ぐなり妻とふ鹿の音こそ遲けれ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588d",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "蕭條原野催閑望、露色蟲聲逐夜滋",
+   "author": "",
+   "text": "うらがるゝ秋の白露そめやわぐ蓬が杣の元の茂さを",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588e",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "秋山過遊秋興遠、仙室泉聲老故溪",
+   "author": "",
+   "text": "己が色の及ばぬ秋も染めかへつ嵐の傳に紅葉ちる溪",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588f",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "清滿移錦銀水石、紅嵐吹浪錦紅西",
+   "author": "",
+   "text": "曉はかゝらむ山の月を見よ雲もとまらず秋風のにし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588g",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "平原露重草煙短、遠浦浪高松月低",
+   "author": "",
+   "text": "宮城野の秋の村雨過やらでそこらの花の枝を垂つゝ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588h",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "無藝無才無所好、琴詩酒興隔提携",
+   "author": "",
+   "text": "月の色に霧な隔てそ難波舟汀の葦のたづさはるとも",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588i",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "凄凉八月々明夜、無限秋風吹袖寒",
+   "author": "",
+   "text": "露そむるやたのゝ淺茅下堪ず秋の夜渡る風の寒さに",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588j",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "鳴枕暗蛩尋露底、繫書遠雁出雲端",
+   "author": "",
+   "text": "秋の夜を蟲のなく〳〵恨むとも盡し思の露の片はし",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588k",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "孤燈背壁曉夢斷、急雨灑窓殘陽殘",
+   "author": "",
+   "text": "昔見し秋やいく夜の故鄕に今も有明の月ぞのこれる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588l",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "鷄犬聲稀隣里靜、遙村人定漏可聞",
+   "author": "",
+   "text": "朝な〳〵散行く萩の下紅葉移ろふ露も秋やたけぬる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588m",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "萬物變衰愁恐候、流年徐暮半空過",
+   "author": "",
+   "text": "埋れて木葉を誘ふ谷川の知られぬ波に秋ぞ過ぎぬる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588n",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "芳閣憑架殘花悴、橘葉滿階明月多",
+   "author": "",
+   "text": "詠つゝ幾年々の秋の月あらましかばのなきぞ多かる",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588o",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "露染湘山千嶺樹、風驚桂水九秋波",
+   "author": "",
+   "text": "龍田川神代もきかでふりにけり唐紅の瀨々のうき波",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588p",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "寒閨砧杵向霜怨、醉客徒誇白綺歌",
+   "author": "",
+   "text": "自から秋の哀を身につけて歸るこさかの夕ぐれの歌",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588q",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "短略悠楊雲物冷、蕭條景色望方幽",
+   "author": "",
+   "text": "誰かすむ葉山が下の秋風に煙とはるゝ道もかすかに",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588r",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "且數桐葉山人路、遙別荻花商客舟",
+   "author": "",
+   "text": "秋の夜の月にいつ共分かじかし己がよ渡る蜑の釣舟",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588s",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "隣杵曉寒床上月、行衣夕薄袖中秋",
+   "author": "",
+   "text": "露時雨心やすめぬ色々に住まひはこりぬ岡のへの秋",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0588t",
+   "pid": "873675",
+   "pages": [
+    82
+   ],
+   "no": null,
+   "kotobagaki": "秋風吹草空催淚、白露竟零似倍遊",
+   "author": "",
+   "text": "苔の上に昨日の紅葉たきすてゝ秋の林に誰遊びけむ",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -10790,7 +11800,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "",
+   "kotobagaki": "聞聲忍戀",
    "author": "",
    "text": "秋の霜に移ふ花の名計もかけずよ蟲の鳴音ならねば",
    "sachu": "",
@@ -10804,9 +11814,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "",
+   "kotobagaki": "忍親眼戀",
    "author": "",
-   "text": "目ももににてて見見しの色こき野邊の草葉也とも",
+   "text": "目も遙に燃ては見えし紫の色こき野邊の草葉也とも",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -10818,7 +11828,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "",
+   "kotobagaki": "祈不逢戀",
    "author": "",
    "text": "行き歸り逢瀨も知らぬ御禊川悲しき事は數增りつゝ",
    "sachu": "",
@@ -10832,7 +11842,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "",
+   "kotobagaki": "旅宿逢戀",
    "author": "",
    "text": "立田山木の葉の下の假枕かはすも仇に露こぼれつゝ",
    "sachu": "",
@@ -10876,7 +11886,7 @@
    "no": null,
    "kotobagaki": "遇不合戀",
    "author": "",
-   "text": "よそ人は何なか〳〵の夢ならで間の現の見えぬ而影",
+   "text": "よそ人は何なか〳〵の夢ならで闇の現の見えぬ面影",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -10904,7 +11914,7 @@
    "no": null,
    "kotobagaki": "疑眞僞戀",
    "author": "",
-   "text": "誰誰誠誠誠の僞のいかならむ賴まれぬべき筆の跡かな",
+   "text": "誰が誠誰の僞のいかならむ賴まれぬべき筆の跡かな",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -10932,7 +11942,7 @@
    "no": null,
    "kotobagaki": "被厭賤戀",
    "author": "",
-   "text": "色に出でゝ云な桑りそ櫻戶の明け乍らなる春の袂を",
+   "text": "色に出でゝ云な榮りそ櫻戶の明け乍らなる春の袂を",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -10988,7 +11998,7 @@
    "no": null,
    "kotobagaki": "依戀祈身",
    "author": "",
-   "text": "長かれよあらば逢世と手向して年のを祈る森の注經",
+   "text": "長かれよあらば逢世と手向して年のを祈る森の注連",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11044,7 +12054,7 @@
    "no": null,
    "kotobagaki": "互恨絶戀",
    "author": "",
-   "text": "藻汐草紙のすさびもかき絕えぬ里の知べの心比べに",
+   "text": "藻汐草紙のすさびもかき絶えぬ里の知べの心比べに",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11070,9 +12080,9 @@
     84
    ],
    "no": null,
-   "kotobagaki": "",
+   "kotobagaki": "薄暮松風",
    "author": "",
-   "text": "植ねおきし我が物からの庭の松夕は風の聲ぞ侮しき",
+   "text": "植ゑおきし我が物からの庭の松夕は風の聲ぞ悔しき",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11086,7 +12096,7 @@
    "no": null,
    "kotobagaki": "雨中綠竹",
    "author": "",
-   "text": "一色色へへ靑葉の竹の憂き節に身を知る雨の哀れ世中",
+   "text": "色かへぬ靑葉の竹の憂き節に身を知る雨の哀れ世中",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11100,7 +12110,7 @@
    "no": null,
    "kotobagaki": "浪洗石苔",
    "author": "",
-   "text": "早瀬川いはうつ波の白妙に苦の袂もいろぞつれなき",
+   "text": "早瀬川いはうつ波の白妙に苔の袂もいろぞつれなき",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11140,7 +12150,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "河水流〓",
+   "kotobagaki": "河水流淸",
    "author": "",
    "text": "秋の水淸瀧川の夕日かげ木葉もうかず發るばかりは",
    "sachu": "",
@@ -11156,7 +12166,7 @@
    "no": null,
    "kotobagaki": "春秋野遊",
    "author": "",
-   "text": "問じ野の霞も霧も分けなれぬ初音の小松まつ蟲の聲",
+   "text": "同じ野の霞も霧も分けなれぬ初音の小松まつ蟲の聲",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11224,7 +12234,7 @@
     84
    ],
    "no": null,
-   "kotobagaki": "月霧中友",
+   "kotobagaki": "月羇中友",
    "author": "",
    "text": "夕月夜宿かりそめし影ながら幾有明の友となるらむ",
    "sachu": "",
@@ -11240,7 +12250,7 @@
    "no": null,
    "kotobagaki": "旅泊夜雨",
    "author": "",
-   "text": "旅衣のくや玉の緖よるの雨は袖に亂れて夢も結ばず",
+   "text": "旅衣ぬくや玉の緖よるの雨は袖に亂れて夢も結ばず",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11254,7 +12264,7 @@
    "no": null,
    "kotobagaki": "海邊曉雲",
    "author": "",
-   "text": "。明明とて泊り消出づる友舟の星の紛れに雲ぞ分るゝ",
+   "text": "明ぬとて泊り漕出づる友舟の星の紛れに雲ぞ分るゝ",
    "sachu": "",
    "poems": [],
    "jo": ""
@@ -11268,7 +12278,63 @@
    "no": null,
    "kotobagaki": "寄夢無常",
    "author": "",
-   "text": "一〓めばいやはかななる夢の中に身を幾よとて覺ぬ歎ぞ",
+   "text": "醒めばいやはかななる夢の中に身を幾よとて覺ぬ歎ぞ",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0804a",
+   "pid": "873675",
+   "pages": [
+    84
+   ],
+   "no": null,
+   "kotobagaki": "寄草述懷",
+   "author": "",
+   "text": "引棄つる例も悲し掻つめしおどろの道の元の朽葉を",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0804b",
+   "pid": "873675",
+   "pages": [
+    84
+   ],
+   "no": null,
+   "kotobagaki": "寄木述懷",
+   "author": "",
+   "text": "九重のとのへの棟忘るなよ六十の友は朽てやみぬと",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0804c",
+   "pid": "873675",
+   "pages": [
+    84
+   ],
+   "no": null,
+   "kotobagaki": "逐日懷舊",
+   "author": "",
+   "text": "天の戶の明る日每に忍ぶとて知らぬ昔は立も歸らず",
+   "sachu": "",
+   "poems": [],
+   "jo": ""
+  },
+  {
+   "id": "zkt-shuigusou-ingai-0804d",
+   "pid": "873675",
+   "pages": [
+    84
+   ],
+   "no": null,
+   "kotobagaki": "社頭祝言",
+   "author": "",
+   "text": "祈るより神もさこそは願ふらめ君明かに民安くとは",
    "sachu": "",
    "poems": [],
    "jo": ""
