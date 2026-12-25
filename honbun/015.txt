@@ -1,50 +1,50 @@
-zkt-shuigusou-ingai-0630	701	卯花		咲咲咲かず里わく影を驗とて月なき宵にさゆる卯花	
-zkt-shuigusou-ingai-0631	702	英		幾年か神のみ山におひぬらむ二葉に見ゆる葵なれ共	
-zkt-shuigusou-ingai-0632	703	郭公		思ひ寢の夢路に名のる郭公聞き合すべき一聲もがな	
-zkt-shuigusou-ingai-0633	704	葛蒲		。夏友〓のみかは萬〓ぐさ心にさへぞ今日はかゝれる	
-zkt-shuigusou-ingai-0634	705	早苗		。水まさる山田の早苗雨ふれば緣も深くなりにける哉	
-zkt-shuigusou-ingai-0635	706	照射		co照射する火串の松の消て後間に惑ふは此世のみかは	
-zkt-shuigusou-ingai-0636	707	五百日		po梅雨は天の川原も變るらむ八重立つ雲の波の深さに	
-zkt-shuigusou-ingai-0637	708	盧橋		10夕まぐれ花たちばなに吹く風よ哀は秋と思ひける哉	
-zkt-shuigusou-ingai-0638	709	益		10間といへばまづ燃え增る益もや月に慰む思なるらむ	
-zkt-shuigusou-ingai-0639	710	蚊遣火		加さらでだにいぶせき宿ぞ蚊遺火に燻る煙の立ぬ夜もなく	
-zkt-shuigusou-ingai-0640	711	運		bo薬葉のにしに契の深ければ上こす露に秋ぞうかべる	
-zkt-shuigusou-ingai-0641	712	氷室		∞夏の日の照すにこほる氷室山理ならぬ身をや恨みむ	
-zkt-shuigusou-ingai-0642	713	泉		pp掬ぷ手に岩もる水を堰止めて夏の日數を過しつる哉	
-zkt-shuigusou-ingai-0643	714	荒和被		0-御禊川流すあさぢを吹く風に神の心や廉きはつらむ	
-zkt-shuigusou-ingai-0644	715	秋二十首立秋		朝まだき霧はこめねと三笠山秋の仄に立ちにける哉	
-zkt-shuigusou-ingai-0645	716	七夕		七夕のあひ見る年は重なれど馴るゝ程なき天の羽衣	
-zkt-shuigusou-ingai-0646	717	萩		一路わくる野原の萩の花摺は月さへ袖にうつる也けり	
-zkt-shuigusou-ingai-0647	718	女郞花		女郎花をるもをしまぬ白露の玉の答いかさまにせむ	
-zkt-shuigusou-ingai-0648	719	薄		あだし野の風に亂るゝ糸薄くる人なしに何招くらむ	
-zkt-shuigusou-ingai-0649	720	刈萱		風すぐる萱が下根の露ばかり程なき世をや思亂れむ	
-zkt-shuigusou-ingai-0650	721	聞		七一秋の來て綻びぬとや藤裕裾野の原の四方ににほへる	
-zkt-shuigusou-ingai-0651	722			人原原や霧の絶間に風吹ば色も身にしむ物にぞ有ける	
-zkt-shuigusou-ingai-0652	723			秋來れば誰が言傳を待たねども心にかゝる初腫の聲	
-zkt-shuigusou-ingai-0653	724			山里の秋の寢覺の寂しきは妻とふ鹿ぞ頼みなりける	
-zkt-shuigusou-ingai-0654	725			下草の上とやよそに思はまし引人もなき露の深さを	
-zkt-shuigusou-ingai-0655	726			詠めする夕の空も霧立ちぬ隔たりゆくは昔のみかは	
-zkt-shuigusou-ingai-0656	727			晩の夢の名殘を詠むればこれもはかなき朝貌のはな	
-zkt-shuigusou-ingai-0657	728	駒迎		引渡す關の杉村月もれば皆かけふちの駒とこそみれ	
-zkt-shuigusou-ingai-0658	729	月		長しとも思果てまし秋の夜に明るもつらき月の影哉	
-zkt-shuigusou-ingai-0659	730	接衣		寂しさを又打添ふる衣かな音を寢覺の友と聞けども	
-zkt-shuigusou-ingai-0660	731	蟲		つれ〳〵と詠むる宿の夕暮に人まつ蟲の聲も惜まず	
-zkt-shuigusou-ingai-0661	732	菊		白菊の心し變る花ならば色うつろはぬ秋もあらまし	
-zkt-shuigusou-ingai-0662	733	紅葉		くれて深き紅葉は山姫の染めける色の限なりけり	
-zkt-shuigusou-ingai-0663	734	九月畫		今日のみと思はぬ空の暮るだに秋の夕は哀ならずや	
-zkt-shuigusou-ingai-0664	735	冬十五首初冬		いかなれや四方の籬は荒frh果て猶冬籠る深山べの里	
-zkt-shuigusou-ingai-0665	736	時雨		紅葉ばや時雨る儘に散果つる又も野山の色變りゆく	
-zkt-shuigusou-ingai-0666	737	霜		散り殘る草葉も變る朝霜の秋の形見はおかぬ也けり	
-zkt-shuigusou-ingai-0667	738	霰		有馬山おろす嵐の寂しきに散ふるなりゐなのさゝ原	
-zkt-shuigusou-ingai-0668	739	雪		112老老つる谷の松が枝埋れて雪さへ最どふりにける哉	
-zkt-shuigusou-ingai-0669	740	寒蘆		海士小舟やゝたつ障る蘆の葉に心も止る今朝の雪哉	
-zkt-shuigusou-ingai-0670	741	千鳥		セ〓期の松吹く風や寒からむ冬の夜深く千鳥鳴くなり	
-zkt-shuigusou-ingai-0671	742	氷		難波江の氷に閉づる溶標冬の深さのしるしとぞみる	
-zkt-shuigusou-ingai-0672	743			水鳥のうきねよ何の契にて氷と霜とむすびおきけむ	
-zkt-shuigusou-ingai-0673	744			夕暮は網代にかゝる氷魚故に人も立寄る字治の河浪	
-zkt-shuigusou-ingai-0674	745			天の戶のまだ明やらぬ月影に聞くも爽けき赤星の聲	
-zkt-shuigusou-ingai-0675	746			雪深き交野の道を踏分けて絕の日頃の御狩をぞする	
-zkt-shuigusou-ingai-0676	747			炭炭のやくと爪木をこりつめて短に咽ぶ小野の里人	
-zkt-shuigusou-ingai-0677	748			見る儘に頓て消え行く埋火の侵き世をも賴みける哉	
-zkt-shuigusou-ingai-0678	749	歲暮		明るより暮ぬとのみぞ惜まるゝ今日は今年の限と思へば	
-zkt-shuigusou-ingai-0679	750	戀十首初戀		逢ふ迄の契ならずばいかゞせむか計人を思染めても	
+zkt-shuigusou-ingai-0638	701	螢		闇といへばまづ燃え增る螢もや月に慰む思なるらむ	
+zkt-shuigusou-ingai-0639	702	蚊遣火		さらでだにいぶせき宿ぞ蚊遣火に燻る煙の立ぬ夜もなく	
+zkt-shuigusou-ingai-0640	703	蓮		蓮葉のにしに契の深ければ上こす露に秋ぞうかべる	
+zkt-shuigusou-ingai-0641	704	氷室		夏の日の照すにこほる氷室山理ならぬ身をや恨みむ	
+zkt-shuigusou-ingai-0642	705	泉		掬ぶ手に岩もる水を堰止めて夏の日數を過しつる哉	
+zkt-shuigusou-ingai-0643	706	荒和祓		御禊川流すあさぢを吹く風に神の心や靡きはつらむ	
+zkt-shuigusou-ingai-0644	707	秋二十首　立秋		朝まだき霧はこめねど三室山秋の仄に立ちにける哉	
+zkt-shuigusou-ingai-0645	708	七夕		七夕のあひ見る年は重なれど馴るゝ程なき天の羽衣	
+zkt-shuigusou-ingai-0646	709	萩		露わくる野原の萩の花摺は月さへ袖にうつる也けり	
+zkt-shuigusou-ingai-0647	710	女郞花		女郎花をるもをしまぬ白露の玉の簪いかさまにせむ	
+zkt-shuigusou-ingai-0648	711	薄		あだし野の風に亂るゝ糸薄くる人なしに何招くらむ	
+zkt-shuigusou-ingai-0649	712	刈萱		風すぐる萱が下根の露ばかり程なき世をや思亂れむ	
+zkt-shuigusou-ingai-0650	713	蘭		秋の來て綻びぬとや藤袴裾野の原の四方ににほへる	
+zkt-shuigusou-ingai-0651	714	荻		荻原や霧の絶間に風吹ば色も身にしむ物にぞ有ける	
+zkt-shuigusou-ingai-0652	715	雁		秋來れば誰が言傳を待たねども心にかゝる初雁の聲	
+zkt-shuigusou-ingai-0653	716	鹿		山里の秋の寢覺の寂しきは妻とふ鹿ぞ頼みなりける	
+zkt-shuigusou-ingai-0654	717	露		下草の上とやよそに思はまし引人もなき露の深さを	
+zkt-shuigusou-ingai-0655	718	霧		詠めする夕の空も霧立ちぬ隔たりゆくは昔のみかは	
+zkt-shuigusou-ingai-0656	719	槿		曉の夢の名殘を詠むればこれもはかなき朝貌のはな	
+zkt-shuigusou-ingai-0657	720	駒迎		引渡す關の杉村月もれば皆かけふちの駒とこそみれ	
+zkt-shuigusou-ingai-0658	721	月		長しとも思果てまし秋の夜に明るもつらき月の影哉	
+zkt-shuigusou-ingai-0659	722	擣衣		寂しさを又打添ふる衣かな音を寢覺の友と聞けども	
+zkt-shuigusou-ingai-0660	723	蟲		つれ〳〵と詠むる宿の夕暮に人まつ蟲の聲も惜まず	
+zkt-shuigusou-ingai-0661	724	菊		白菊の心し變る花ならば色うつろはぬ秋もあらまし	
+zkt-shuigusou-ingai-0662	725	紅葉		秋くれて深き紅葉は山姫の染めける色の限なりけり	
+zkt-shuigusou-ingai-0663	726	九月盡		今日のみと思はぬ空の暮るだに秋の夕は哀ならずや	
+zkt-shuigusou-ingai-0664	727	冬十五首　初冬		いかなれや四方の籬は荒(かれイ)果て猶冬籠る深山べの里	
+zkt-shuigusou-ingai-0665	728	時雨		紅葉ばや時雨る儘に散果つる又も野山の色變りゆく	
+zkt-shuigusou-ingai-0666	729	霜		散り殘る草葉も變る朝霜の秋の形見はおかぬ也けり	
+zkt-shuigusou-ingai-0667	730	霰		有馬山おろす嵐の寂しきに霰ふるなりゐなのさゝ原	
+zkt-shuigusou-ingai-0668	731	雪		老果つる谷の松が枝埋れて雪さへ最どふりにける哉	
+zkt-shuigusou-ingai-0669	732	寒蘆		海士小舟やゝたつ障る蘆の葉に心も止る今朝の雪哉	
+zkt-shuigusou-ingai-0670	733	千鳥		蟲明の松吹く風や寒からむ冬の夜深く千鳥鳴くなり	
+zkt-shuigusou-ingai-0671	734	氷		難波江の氷に閉づる澪標冬の深さのしるしとぞみる	
+zkt-shuigusou-ingai-0672	735	水鳥		水鳥のうきねよ何の契にて氷と霜とむすびおきけむ	
+zkt-shuigusou-ingai-0673	736	網代		夕暮は網代にかゝる氷魚故に人も立寄る宇治の河浪	
+zkt-shuigusou-ingai-0674	737	神樂		天の戶のまだ明やらぬ月影に聞くも爽けき赤星の聲	
+zkt-shuigusou-ingai-0675	738	鷹狩		雪深き交野の道を踏分けて絕ぬ日頃の御狩をぞする	
+zkt-shuigusou-ingai-0676	739	炭竈		炭竈のやくと爪木をこりつめて煙に咽ぶ小野の里人	
+zkt-shuigusou-ingai-0677	740	埋火		見る儘に頓て消え行く埋火の儚き世をも賴みける哉	
+zkt-shuigusou-ingai-0678	741	歲暮		明るより暮ぬとのみぞ惜まるゝ今日は今年の限と思へば	
+zkt-shuigusou-ingai-0679	742	戀十首　初戀		逢ふ迄の契ならずばいかゞせむか計人を思染めても	
+zkt-shuigusou-ingai-0680	743	忍戀		哀とも人に知らるゝ思だに積るは如何味氣なき世を	
+zkt-shuigusou-ingai-0681	744	不逢戀		さよ衣恨を人に重ねつゝあはでやよゝを隔果つべき	
+zkt-shuigusou-ingai-0682	745	初逢戀		むすびてもなか〳〵濡るゝ袂哉阿武隈川の深き思に	
+zkt-shuigusou-ingai-0683	746	後朝戀		栞りするは山が峯の露けきも歸に道は迷はぬものを	
+zkt-shuigusou-ingai-0684	747	逢不遇戀		逢見てもあはでも同じ歎にて誓ひしことは變果てぬる	
+zkt-shuigusou-ingai-0685	748	旅戀		秋萩の下葉を結ぶ草まくら色づく袖の露をまがへよ	
+zkt-shuigusou-ingai-0686	749	思		淺ましや淺間の嶽に立つ煙たへぬ思を知る人もなし	
+zkt-shuigusou-ingai-0687	750	片戀		味氣なく歎く命も絕えぬべし忘られはつる長き契に	

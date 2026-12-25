@@ -1,8 +1,8 @@
-zkt-shuigusou-ingai-0229a22	251			江に生る眞菰をあさるとて影にも駒の離れぬる哉	
+zkt-shuigusou-ingai-0229a22	251			濁江に生る眞菰をあさるとて影にも駒の離れぬる哉	
 zkt-shuigusou-ingai-0229a23	252			星の影の西に廻るも惜まれて明なむとする春夜の空	
-zkt-shuigusou-ingai-0229a24	253			へりも糸も絕えたるみすの跡も皆花に埋める古鄕の春	
+zkt-shuigusou-ingai-0229a24	253			へりも糸も絕えたるみすの隙も皆花に埋める古鄕の春	
 zkt-shuigusou-ingai-0229a25	254			鳥の音も花の香りも春ながら眺めはれせぬ蓬生の宿	
-zkt-shuigusou-ingai-0229a26	255			契らねど人の待たるゝ夕哉狩花殘る今日のたつみに	
+zkt-shuigusou-ingai-0229a26	255			契らねど人の待たるゝ夕哉猶花殘る今日のたつみに	
 zkt-shuigusou-ingai-0229a27	256			りちの歌に琴の音あへる夕まぐれ片糸靡く庭の靑柳	
 zkt-shuigusou-ingai-0229a28	257			沼水のあたりも匂ふ杜若今日のみ春と見てや返らむ	
 zkt-shuigusou-ingai-0229a29	258	夏十首		流轉するみつの境の似れる哉惜みし春も別れぬる夏	
@@ -12,39 +12,39 @@ zkt-shuigusou-ingai-0229a32	261			假初のつまとは見れど菖蒲草軒の�
 zkt-shuigusou-ingai-0229a33	262			よきて吹け花たちばなの下風に匂も色もさそふ淚を	
 zkt-shuigusou-ingai-0229a34	263			尋ねつる岩井の淸水岩越えて結ばぬ袖に秋風ぞ吹く	
 zkt-shuigusou-ingai-0229a35	264			れいの聲かねのひゞきも秋近し庵も寺も山深くして	
-zkt-shuigusou-ingai-0230	265			權少	
-zkt-shuigusou-ingai-0231	266			な染めぬより時雨まつらし大堰河嵐の山の夏の木の本	
-zkt-shuigusou-ingai-0232	267			釣射にはかなくあかす旅人のうきね凉しき夏の短夜	
-zkt-shuigusou-ingai-0233	268			一ねに返る花を恨みし春よりも形見とまらぬ夏の幕哉	
-zkt-shuigusou-ingai-0234	269	秋十首		ニ波路より秋や立つらむ須膚の關朝けの空に變る浦風	
-zkt-shuigusou-ingai-0235	270			維のへうし紐の玉ゆらとき風は天の河原に雲や捲らむ	
-zkt-shuigusou-ingai-0236	271			紐ぶぶ靈荻ふく風のいろごとに心みだるゝ眞野の萩原	
-zkt-shuigusou-ingai-0237	272			法学ののささかかる月影の袖に露おく秋は來にけり	
-zkt-shuigusou-ingai-0238	273			井筒より馴れこし髪の長き夜を獨かきやる秋の手枕	
-zkt-shuigusou-ingai-0239	274			殘なな散散なな後のいかならむ下葉色づく萩の白露	
-zkt-shuigusou-ingai-0240	275			惜侘び心もつきの夜を重ね月傾ぶけば秋もとまらず	
-zkt-shuigusou-ingai-0241	276			〓返返し幾秋風にたぐふらむ正木のかづら色變りつゝ	
-zkt-shuigusou-ingai-0242	277			聞ぞうき秋を限と眺めても月に別るゝ形見なりせば	
-zkt-shuigusou-ingai-0243	278			松風はたぐふ木葉もなき物を秋の殘らぬ聲聞ゆらむ	
-zkt-shuigusou-ingai-0244	279	冬十首		みけたずとも優く置ける露をだに秋の形見は拂ふ木枯	
-zkt-shuigusou-ingai-0245	280			シ深き夜の楢の葉分に傅ひ來て時雨にかへる夢の通路	
-zkt-shuigusou-ingai-0246	281			この內の思も冬やまさるらむ箱に迷へるつるの諸聲	
-zkt-shuigusou-ingai-0247	282			えこそ見ね打以す程の夢をだに風にわぶる椎の下蔭	
-zkt-shuigusou-ingai-0248	283			蝶のゐし花はさながら霜かれて匂ぞ殘る菊の眞垣に	
-zkt-shuigusou-ingai-0249	284			い叢鴨の騷ぐ入江に氷柱ゐて重なる霜の幾重さゆらむ	
-zkt-shuigusou-ingai-0250	285			ささかかる字治の河長袖ぬれて平のほかに拂ふ白雪	
-zkt-shuigusou-ingai-0251	286			心昨日けふとはゞとへかし雲冴て雪散初むる峯の松風	
-zkt-shuigusou-ingai-0252	287			由良のとの潮風烈し舟渡り冬をばすごせ後も逢見む	
-zkt-shuigusou-ingai-0253	288			一廻りつゝ雪にひらくる梅が枝の下の匂に春ぞ通へる	
-zkt-shuigusou-ingai-0254	289	戀七首		ニ奥奧の信夫もぢ摺亂れつヽ色にを戀ひむ思染めてき	
-zkt-shuigusou-ingai-0255	290			下にのみ戀やは更に山城のみつのゝ何菰假寢也とも	
-zkt-shuigusou-ingai-0256	291			ゑひぐしのさしても馴れぬ名殘故豊明の影ぞ戀しき	
-zkt-shuigusou-ingai-0257	292			引すゑて分かで馴れこし梓弓却て人を戀むとやせし	
-zkt-shuigusou-ingai-0258	293			かもりぬべし涙せき敢ぬ床の上に絕ず物思ふ人の歎は	
-zkt-shuigusou-ingai-0259	294			瀬を早み岩きる波の世と共に玉散る計碎けてぞふる	
-zkt-shuigusou-ingai-0260	295			過て行く月日もつらし人知れず賴めし儘の中の契は	
-zkt-shuigusou-ingai-0261	296	いろはの歌の後これも同じさまに御つかひを立てながらとりあへざりしいたづらごとにや春五首		聲ののちちに春をきたりと知するは身の代衣梅の花蜜	
-zkt-shuigusou-ingai-0262	297			春と云ば角ぐむ葦のよの程を氣色にみする澤の春駒	
-zkt-shuigusou-ingai-0263	298			っ淡みどり空になみよる絲ゆふに亂れて紛ふ窓の靑柳	
-zkt-shuigusou-ingai-0264	299			種ゑおきし梢の梅の春きぜを思ふもしるく來居る爲	
-zkt-shuigusou-ingai-0265	300			色に散る花に恨を盡させ難面くよそに過ぬる朝生	
+zkt-shuigusou-ingai-0231	265			染めぬより時雨まつらし大堰河嵐の山の夏の木の本	
+zkt-shuigusou-ingai-0232	266			釣舟にはかなくあかす旅人のうきね凉しき夏の短夜	
+zkt-shuigusou-ingai-0233	267			ねに返る花を恨みし春よりも形見とまらぬ夏の暮哉	
+zkt-shuigusou-ingai-0234	268	秋十首		波路より秋や立つらむ須磨の關朝けの空に變る浦風	
+zkt-shuigusou-ingai-0235	269			羅のへうし紐の玉ゆらとき風は天の河原に雲や捲らむ	
+zkt-shuigusou-ingai-0236	270			結ぶ露荻ふく風のいろごとに心みだるゝ眞野の萩原	
+zkt-shuigusou-ingai-0237	271			浮雲の色さへかはる月影の袖に露おく秋は來にけり	
+zkt-shuigusou-ingai-0238	272			井筒より馴れこし髪の長き夜を獨かきやる秋の手枕	
+zkt-shuigusou-ingai-0239	273			殘なく散りなむ後のいかならむ下葉色づく萩の白露	
+zkt-shuigusou-ingai-0240	274			惜侘び心もつきぬ夜を重ね月傾ぶけば秋もとまらず	
+zkt-shuigusou-ingai-0241	275			繰返し幾秋風にたぐふらむ正木のかづら色變りつゝ	
+zkt-shuigusou-ingai-0242	276			聞ぞうき秋を限と眺めても月に別るゝ形見なりせば	
+zkt-shuigusou-ingai-0243	277			松風はたぐふ木葉もなき物を秋の殘らぬ聲聞ゆらむ	
+zkt-shuigusou-ingai-0244	278	冬十首		けたずとも儚く置ける露をだに秋の形見は拂ふ木枯	
+zkt-shuigusou-ingai-0245	279			深き夜の楢の葉分に傳ひ來て時雨にかへる夢の通路	
+zkt-shuigusou-ingai-0246	280			この內の思も冬やまさるらむ霜に迷へるつるの諸聲	
+zkt-shuigusou-ingai-0247	281			えこそ見ね打臥す程の夢をだに嵐にわぶる椎の下蔭	
+zkt-shuigusou-ingai-0248	282			蝶のゐし花はさながら霜かれて匂ぞ殘る菊の眞垣に	
+zkt-shuigusou-ingai-0249	283			葦鴨の騷ぐ入江に氷柱ゐて重なる霜の幾重さゆらむ	
+zkt-shuigusou-ingai-0250	284			さしかへる宇治の河長袖ぬれて雫のほかに拂ふ白雪	
+zkt-shuigusou-ingai-0251	285			昨日けふとはゞとへかし雲冴て雪散初むる峯の松風	
+zkt-shuigusou-ingai-0252	286			由良のとの潮風烈し舟渡り冬をばすごせ後も逢見む	
+zkt-shuigusou-ingai-0253	287			廻りつゝ雪にひらくる梅が枝の下の匂に春ぞ通へる	
+zkt-shuigusou-ingai-0254	288	戀七首		陸奧の信夫もぢ摺亂れつゝ色にを戀ひむ思染めてき	
+zkt-shuigusou-ingai-0255	289			下にのみ戀やは更に山城のみつのゝ眞菰假寢也とも	
+zkt-shuigusou-ingai-0256	290			ゑひぐしのさしても馴れぬ名殘故豊明の影ぞ戀しき	
+zkt-shuigusou-ingai-0257	291			引すゑて分かで馴れこし梓弓却て人を戀むとやせし	
+zkt-shuigusou-ingai-0258	292			もりぬべし涙せき敢ぬ床の上に絕ず物思ふ人の歎は	
+zkt-shuigusou-ingai-0259	293			瀬を早み岩きる波の世と共に玉散る計碎けてぞふる	
+zkt-shuigusou-ingai-0260	294			過て行く月日もつらし人知れず賴めし儘の中の契は	
+zkt-shuigusou-ingai-0261	295	いろはの歌の後これも同じさまに御つかひを立てながらとりあへざりしいたづらごとにや　春五首		雪のうちに春をきたりと知するは身の代衣梅の花笠	
+zkt-shuigusou-ingai-0262	296			春と云ば角ぐむ葦のよの程を氣色にみする澤の春駒	
+zkt-shuigusou-ingai-0263	297			淡みどり空になみよる絲ゆふに亂れて紛ふ窓の靑柳	
+zkt-shuigusou-ingai-0264	298			植ゑおきし梢の梅の春かぜを思ふもしるく來居る鶯	
+zkt-shuigusou-ingai-0265	299			色に散る花に恨を盡させで難面くよそに過ぬる彌生	
+zkt-shuigusou-ingai-0266	300	夏五首		厭はるゝ名をや立べき年をへて春を隔つる一重の衣	

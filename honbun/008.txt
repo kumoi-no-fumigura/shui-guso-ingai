@@ -1,50 +1,50 @@
-zkt-shuigusou-ingai-0316	351			年の內はよし唯秋のなからなむ心も堪や人も恨めし	
-zkt-shuigusou-ingai-0317	352			幾返り紅葉きぬらむ柞原ちりしく木の葉秋を重ねて	
-zkt-shuigusou-ingai-0318	353			引替る冬の景色の寂しさをまだきに見する秋の山里	
-zkt-shuigusou-ingai-0319	354			知る知ず宿わかるべき今宵かは秋風すさむ庭の月影	
-zkt-shuigusou-ingai-0320	355			状の葉の花なきすゑの露の色月の情は猶おかれけり	
-zkt-shuigusou-ingai-0321	356			雁がねの遙に名のる一聲も物思ふ袖の露ぞうけゝる	
-zkt-shuigusou-ingai-0322	357			よな龍能んの花の色社咲そむれなべての秋は淺芽生の里	
-zkt-shuigusou-ingai-0323	358			西の空いかなる關戶さし込て月と秋との影を留めむ	
-zkt-shuigusou-ingai-0324	359			何を思ふとも知らぬ淚かな秋の寢ざめの曉のとこ	
-zkt-shuigusou-ingai-0325	360			かねてより思ひー色に過ざにけり嵐の山の秋の暮方	
-zkt-shuigusou-ingai-0326	361			的舟的のににつづる波風に入江かなしき秋のくれかな	
-zkt-shuigusou-ingai-0327	362			木の葉落ぬ草葉は枯ぬ何をかは山にも野にも人の詠めむ	
-zkt-shuigusou-ingai-0328	363			殘りりくくええぬる雲の終夜まだた靡かぬ秋の夜の月	
-zkt-shuigusou-ingai-0329	364			あらぬ夜と思ふ計に宿はいでの心の果は月の行方に	
-zkt-shuigusou-ingai-0330	365			輸廻して個々享くる人の世になほ秋の夜の月ぞ少き	
-zkt-shuigusou-ingai-0331	366			あまた見し秋にも更に思ほえずか計すめる月の面影	
-zkt-shuigusou-ingai-0332	367			煙立つ遠の篠屋のくぬぎ原その節もなく秋ぞ悲しき	
-zkt-shuigusou-ingai-0333	368			軒に生ふる慈の末に露までも秋にしをるゝ故郷の空	
-zkt-shuigusou-ingai-0334	369			盡きはつる秋の思に響きあひて枕に寒き鐘の聲かな	
-zkt-shuigusou-ingai-0335	370			きて訪はぬ人のあたりをさは見ばや獨我住里の秋かと	
-zkt-shuigusou-ingai-0336	371			己のみ秋をばよそに御室山岩むす苔に時雨ふれども	
-zkt-shuigusou-ingai-0337	372			具の浦入江の波に秋暮れてあはれ寂しき風の音哉	
-zkt-shuigusou-ingai-0338	373			散る木の葉重なる霜に跡もなし山路の奥の秋の通路	
-zkt-shuigusou-ingai-0339	374			今更に添ふべき秋の日數かはことわりもなき物恨み哉	
-zkt-shuigusou-ingai-0340	375			照りかはる紅葉を案の光にてまづ月ほそき有明の山	
-zkt-shuigusou-ingai-0341	376			妻こふる鹿の心もいかならむ己が聲さへかざる秋風	
-zkt-shuigusou-ingai-0342	377			瑞瑞の水にしきの林いろ〳〵に心うきたつ秋の山川	
-zkt-shuigusou-ingai-0343	378			唐國の昔の人もたへざりし秋のあはれは誰か忍ばぬ	
-zkt-shuigusou-ingai-0344	379			なべてにぞ皆言葉は成ぬべきまだ見ぬ月の秋の光を	
-zkt-shuigusou-ingai-0345	380	いろは文字くさり同じ頃の事にやいづれももとの御歌にかへむとすれば色々もいとヾありがたくや十五首和歌木		國富める民の竈の煙にも外山の木々の本ぞ知らるゝ	
-zkt-shuigusou-ingai-0346	381	火		深き夜のみちにさきだつ松の火の光をくヾる契計や	
-zkt-shuigusou-ingai-0347	382	土		湧初めし始も知らず荒金の土より成れる四方の海山	
-zkt-shuigusou-ingai-0348	383	金		か第さえて月形白き風のうちにおのが秋なる鐘の音哉	
-zkt-shuigusou-ingai-0349	384	水		行くへなみ山の半の露ばかり流るゝ水の末のしら浪	
-zkt-shuigusou-ingai-0350	385	東		朝日さす岸の靑柳うち靡き春くる方はまづしるき哉	
-zkt-shuigusou-ingai-0351	386	西		都より尋ねいく野の花薄ほのかにてらす三日月の空	
-zkt-shuigusou-ingai-0352	387	南		2去去たてし岸のかひある藤波の靡て共に思ひやる哉	
-zkt-shuigusou-ingai-0353	388	北		日影見ぬ此方の軒の陰の雪山の越路は空に知られぬ	
-zkt-shuigusou-ingai-0354	389	中		秋の夜の影傾ぶかぬ望月のとまりは空の最中なり	
-zkt-shuigusou-ingai-0355	390	靑		川竹の葉ごしの色にまがふかな玉の簾にかくる葵は	
-zkt-shuigusou-ingai-0356	391	黃		枝かはす岸の山吹花散りて黄金の露に波ぞこえける	
-zkt-shuigusou-ingai-0357	392	赤		時雨つる雲も日影に染められて紅葉をおろす嶺の風	
-zkt-shuigusou-ingai-0358	393	白		白雲の八重たつ峰の山ざくら空にもつゞく瀧つ川風	
-zkt-shuigusou-ingai-0359	394	黒		島玉の間の現に搔やれどなれてかひなきとこの黑髪	
-zkt-shuigusou-ingai-0360	395	大將殿にて秋の頃育の僧の經よむを聞きて例のこの文字をかみに置きて秋の歌		夏過ぎぬと思ふ計の朝げよりやがて亂るゝ袖の露哉	
-zkt-shuigusou-ingai-0361	396			求ても秋より外の宿もがなことぞともなき袖や乾くと	
-zkt-shuigusou-ingai-0362	397			めぐみぬと見れば暮にし春の草風に驚く秋は來にけり	
-zkt-shuigusou-ingai-0363	398			海山も知らぬわかれの袖の上に梢もやがて秋の夕幕	
-zkt-shuigusou-ingai-0364	399			ほのかなる霧よりをちの秋風や思ふ行方の竹の一村	
-zkt-shuigusou-ingai-0365	400			うつ音も過行く跡におくらさで秋の衣の袖墓ふらむ	
+zkt-shuigusou-ingai-0317	351			幾返り紅葉きぬらむ柞原ちりしく木の葉秋を重ねて	
+zkt-shuigusou-ingai-0318	352			引替る冬の景色の寂しさをまだきに見する秋の山里	
+zkt-shuigusou-ingai-0319	353			知る知ず宿わかるべき今宵かは秋風すさむ庭の月影	
+zkt-shuigusou-ingai-0320	354			荻の葉の花なきすゑの露の色月の情は猶おかれけり	
+zkt-shuigusou-ingai-0321	355			雁がねの遙に名のる一聲も物思ふ袖の露ぞうけゝる	
+zkt-shuigusou-ingai-0322	356			龍たんの花の色社咲そむれなべての秋は淺芽生の里	
+zkt-shuigusou-ingai-0323	357			西の空いかなる關戶さし込て月と秋との影を留めむ	
+zkt-shuigusou-ingai-0324	358			何事を思ふとも知らぬ淚かな秋の寢ざめの曉のとこ	
+zkt-shuigusou-ingai-0325	359			かねてより思ひし色に過ぎにけり嵐の山の秋の暮方	
+zkt-shuigusou-ingai-0326	360			釣舟の遙にいづる波風に入江かなしき秋のくれかな	
+zkt-shuigusou-ingai-0327	361			木の葉落ぬ草葉は枯ぬ何をかは山にも野にも人の詠めむ	
+zkt-shuigusou-ingai-0328	362			殘りなく消えぬる雲の終夜まだた靡かぬ秋の夜の月	
+zkt-shuigusou-ingai-0329	363			あたら夜と思ふ計に宿はいでぬ心の果は月の行方に	
+zkt-shuigusou-ingai-0330	364			輪廻して偶々享くる人の世になほ秋の夜の月ぞ少き	
+zkt-shuigusou-ingai-0331	365			あまた見し秋にも更に思ほえずか計すめる月の面影	
+zkt-shuigusou-ingai-0332	366			煙立つ遠の篠屋のくぬぎ原その節もなく秋ぞ悲しき	
+zkt-shuigusou-ingai-0333	367			軒に生ふる荵の末に露までも秋にしをるゝ故郷の空	
+zkt-shuigusou-ingai-0334	368			盡きはつる秋の思に響きあひて枕に寒き鐘の聲かな	
+zkt-shuigusou-ingai-0335	369			きて訪はぬ人のあたりをさは見ばや獨我住里の秋かと	
+zkt-shuigusou-ingai-0336	370			己のみ秋をばよそに御室山岩むす苔に時雨ふれども	
+zkt-shuigusou-ingai-0337	371			眞野の浦入江の波に秋暮れてあはれ寂しき風の音哉	
+zkt-shuigusou-ingai-0338	372			散る木の葉重なる霜に跡もなし山路の奧の秋の通路	
+zkt-shuigusou-ingai-0339	373			今更に添ふべき秋の日數かはことわりもなき物恨み哉	
+zkt-shuigusou-ingai-0340	374			照りかはる紅葉を峯の光にてまづ月ほそき有明の山	
+zkt-shuigusou-ingai-0341	375			妻こふる鹿の心もいかならむ己が聲さへかぎる秋風	
+zkt-shuigusou-ingai-0342	376			瑠璃の水にしきの林いろ〳〵に心うきたつ秋の山川	
+zkt-shuigusou-ingai-0343	377			唐國の昔の人もたへざりし秋のあはれは誰か忍ばぬ	
+zkt-shuigusou-ingai-0344	378			なべてにぞ皆言葉は成ぬべきまだ見ぬ月の秋の光を	
+zkt-shuigusou-ingai-0345	379	いろは文字くさり同じ頃の事にやいづれももとの御歌にかへむとすれば色々もいとゞありがたくや　十五首和歌　木		國富める民の竈の煙にも外山の木々の本ぞ知らるゝ	
+zkt-shuigusou-ingai-0346	380	火		深き夜のみちにさきだつ松の火の光をくゞる契計や	
+zkt-shuigusou-ingai-0347	381	土		湧初めし始も知らず荒金の土より成れる四方の海山	
+zkt-shuigusou-ingai-0348	382	金		露さえて月影白き風のうちにおのが秋なる鐘の音哉	
+zkt-shuigusou-ingai-0349	383	水		行くへなみ山の雫の露ばかり流るゝ水の末のしら浪	
+zkt-shuigusou-ingai-0350	384	東		朝日さす岸の靑柳うち靡き春くる方はまづしるき哉	
+zkt-shuigusou-ingai-0351	385	西		都より尋ねいく野の花薄ほのかにてらす三日月の空	
+zkt-shuigusou-ingai-0352	386	南		去年たてし岸のかひある藤波の靡て共に思ひやる哉	
+zkt-shuigusou-ingai-0353	387	北		日影見ぬ此方の軒の陰の雪山の越路は空に知られぬ	
+zkt-shuigusou-ingai-0354	388	中		秋の夜の影傾ぶかぬ望月のとまりは空の最中なり鳬	
+zkt-shuigusou-ingai-0355	389	靑		川竹の葉ごしの色にまがふかな玉の簾にかくる葵は	
+zkt-shuigusou-ingai-0356	390	黃		枝かはす岸の山吹花散りて黄金の露に波ぞこえける	
+zkt-shuigusou-ingai-0357	391	赤		時雨つる雲も日影に染められて紅葉をおろす嶺の風	
+zkt-shuigusou-ingai-0358	392	白		白雲の八重たつ峰の山ざくら空にもつゞく瀧つ川風	
+zkt-shuigusou-ingai-0359	393	黑		烏玉の闇の現に搔やれどなれてかひなきとこの黑髪	
+zkt-shuigusou-ingai-0360	394	大將殿にて秋の頃宵の僧の經よむを聞きて例のこの文字をかみに置きて秋の歌		夏過ぎぬと思ふ計の朝げよりやがて亂るゝ袖の露哉	
+zkt-shuigusou-ingai-0361	395			求ても秋より外の宿もがなことぞともなき袖や乾くと	
+zkt-shuigusou-ingai-0362	396			めぐみぬと見れば暮にし春の草風に驚く秋は來に鳬	
+zkt-shuigusou-ingai-0363	397			海山も知らぬわかれの袖の上に梢もやがて秋の夕暮	
+zkt-shuigusou-ingai-0364	398			ほのかなる霧よりをちの秋風や思ふ行方の竹の一村	
+zkt-shuigusou-ingai-0365	399			うつ音も過行く跡におくらさで秋の衣の袖慕ふらむ	
+zkt-shuigusou-ingai-0366	400			れきさんの裾野の小田の秋風や靡きし人の始也けむ	
